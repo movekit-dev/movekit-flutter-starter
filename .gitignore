@@ -1,0 +1,14 @@
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+.DS_Store
+.env
+.env*.local
+*.iml
+.idea/
+
+# Imported licensed media stays local; never commit raw MoveKit MP4s or posters to public repos
+assets/movekit/

@@ -1,0 +1,33 @@
+MoveKit Flutter Starter - License Boundary Notice
+
+1. Starter App Code
+   The Dart and Flutter source files in this repository are licensed under the
+   MIT License (see LICENSE).
+
+2. Public Exercise Metadata (`movekit-dev/exercise-database`)
+   The structured exercise catalog fetched at runtime from
+   https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.json
+   is licensed under CC BY 4.0. It is safe to use in commercial and
+   non-commercial production apps with attribution (pin a release tag like
+   `@v1.0.20261204` for immutable snapshots).
+   Attribution: Exercise data by MoveKit (https://movekit.com), CC BY 4.0.
+
+3. Excluded Media and Licensed Content (NOT under MIT or CC BY 4.0)
+   This repository contains starter code ONLY. No MoveKit video or poster
+   binary files are distributed here. MoveKit 3D exercise animation videos
+   (.mp4), poster images (.webp, .png, .jpg), preview thumbnails, promotional
+   README preview images, and commercial coaching instructions are excluded
+   from MIT and CC BY 4.0.
+
+   Preview URLs (`poster` and `preview` fields in the public JSON) point to
+   watermarked previews hosted on https://previews.movekit.com for local
+   development, staging, and evaluation only. They are served on a best-effort
+   basis with no uptime SLA and may change or be rate-limited. Do not ship
+   watermarked previews in production apps, mirror or redistribute raw MoveKit
+   media, remove watermarks, or train AI models on MoveKit animations.
+
+   To license clean, high-resolution H.264 MP4 clips, exact first-frame posters,
+   and audited coaching instructions for your app, see:
+   - License Agreement: https://movekit.com/license
+   - Developer API Docs: https://movekit.com/docs
+   - Packs & Pricing: https://movekit.com/packs
