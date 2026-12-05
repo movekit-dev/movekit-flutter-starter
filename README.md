@@ -1,6 +1,6 @@
 # MoveKit Flutter Starter
 
-Flutter starter app (Dart 3.5+ null-safe + `video_player` + `http`) for browsing and playing MoveKit's 697 3D exercise animations. Starts with zero API key against live watermarked evaluation previews, then upgrades to bundled self-hosted clips or MoveKit Hosted streaming with a single `activeMediaMode` change.
+Flutter starter app (Dart 3.5+ null-safe + `video_player` + `http`) for browsing and playing MoveKit 3D exercise animations. Starts with zero API key against live watermarked evaluation previews, then upgrades to bundled self-hosted clips or MoveKit Hosted streaming with a single `activeMediaMode` change.
 
 <p align="center">
   <a href="https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=movekit-flutter-starter">
