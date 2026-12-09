@@ -1,5 +1,5 @@
 name: movekit_flutter_starter
-description: Flutter starter app for MoveKit's 697 3D exercise animations using video_player and a unified preview/local/hosted media resolver.
+description: Flutter starter app for MoveKit 3D exercise animations using video_player and a unified preview/local/hosted media resolver.
 publish_to: 'none'
 version: 1.0.0+1
 

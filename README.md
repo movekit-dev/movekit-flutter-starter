@@ -24,7 +24,7 @@ cd movekit-flutter-starter && flutter create . && flutter pub get
 flutter run
 ```
 
-`flutter create .` generates native `ios/`, `android/`, and `web/` runner folders for your installed Flutter SDK without overwriting `lib/` or `test/`. On launch, the app fetches all 697 exercises from `movekit-dev/exercise-database` on jsDelivr CDN and plays muted, looping previews immediately.
+`flutter create .` generates native `ios/`, `android/`, and `web/` runner folders for your installed Flutter SDK without overwriting `lib/` or `test/`. On launch, the app fetches all <!-- movekit:count -->697<!-- /movekit:count --> exercises from `movekit-dev/exercise-database` on jsDelivr CDN and plays muted, looping previews immediately.
 
 Run the unit tests anytime:
 
@@ -37,7 +37,7 @@ flutter test
 - **Typed catalog wrapper model (`lib/models/exercise.dart`):** Parses the real `{ count, source, license, about, exercises }` wrapper from `exercise-database`, normalizing `id` as `String` along with `aliases`, `primaryMuscles`, `secondaryMuscles`, `equipment`, `implementsNeeded`, `movementPattern`, `difficulty`, `durationSeconds`, `poster`, and `preview`.
 - **Unified Dart media resolver (`lib/services/exercise_media_resolver.dart`):** Mirrors `createExerciseMediaResolver` from `movekit@0.2.0` across `ExerciseMediaMode.preview`, `ExerciseMediaMode.local`, and `ExerciseMediaMode.hosted`. Throws a `StateError` if `fallbackToPreview` is enabled in release mode (`kReleaseMode`) so watermarked previews never ship to production.
 - **Leak-free `video_player` card (`lib/widgets/exercise_video_card.dart`):** Supports both network URLs and bundled Flutter assets, muted looping with `mixWithOthers: true`, reduced-motion handling (`MediaQuery.disableAnimationsOf`), first-frame poster placeholder while initializing, and strict `dispose()` cleanup in scrollable lists.
-- **Material 3 browser (`lib/main.dart`):** Light and dark theme support, instant search across names and aliases, and horizontal filter chips for all 16 primary muscle groups.
+- **Material 3 browser (`lib/main.dart`):** Light and dark theme support, instant search across names and aliases, and horizontal filter chips for all <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscle groups.
 - **Unit tests (`test/exercise_media_resolver_test.dart`):** Covers wrapper JSON parsing, alias matching, preview/local/hosted resolution, Paid Pack ZIP metadata, and the `kReleaseMode` guard.
 
 ## One-line production upgrade (`preview` -> `local` or `hosted`)
