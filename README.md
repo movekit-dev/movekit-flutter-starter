@@ -24,7 +24,7 @@ cd movekit-flutter-starter && flutter create . && flutter pub get
 flutter run
 ```
 
-`flutter create .` generates native `ios/`, `android/`, and `web/` runner folders for your installed Flutter SDK without overwriting `lib/` or `test/`. On launch, the app fetches all <!-- movekit:count -->708<!-- /movekit:count --> exercises from `movekit-dev/exercise-database` on jsDelivr CDN and plays muted, looping previews immediately.
+`flutter create .` generates native `ios/`, `android/`, and `web/` runner folders for your installed Flutter SDK without overwriting `lib/` or `test/`. On launch, the app fetches all <!-- movekit:count -->711<!-- /movekit:count --> exercises from `movekit-dev/exercise-database` on jsDelivr CDN and plays muted, looping previews immediately.
 
 Run the unit tests anytime:
 
